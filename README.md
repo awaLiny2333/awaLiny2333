@@ -3,6 +3,7 @@
 - 🌱 Currently learning HarmonyOS developing and related stuffs.
 - 📫 Send Emails to → meowycat@qq.com
 - ⚡ Fun fact: Liny loves to meow from time to time.
+- 💡 Hello from HarmonyOS!
 
 <!---
 awaLiny2333/awaLiny2333 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
